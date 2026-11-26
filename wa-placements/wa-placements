@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+if [[ ${1:-} == import-export ]]; then
+  shift
+  exec python3 "$script_dir/import_export.py" "$@"
+fi
+exec /opt/node/bin/node --no-warnings "$script_dir/cli.mjs" "$@"

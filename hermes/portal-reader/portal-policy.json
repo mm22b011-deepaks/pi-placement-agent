@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "login_page": "/students",
+  "login_action": "https://placement.example.edu/studentlogin",
+  "login_fields": {
+    "username": "rollNumber",
+    "password": "studentPassword",
+    "csrf": [
+      "_token"
+    ],
+    "ignored_inputs": [
+      "rollNumberSignup"
+    ]
+  },
+  "reads": [
+    {
+      "path": "/students",
+      "query": []
+    },
+    {
+      "path": "/students-dashboard",
+      "query": []
+    },
+    {
+      "path": "/students-all-companies",
+      "query": [
+        "page"
+      ]
+    },
+    {
+      "path": "/students-applied-companies",
+      "query": []
+    },
+    {
+      "path": "/students-my-test-ppt",
+      "query": []
+    },
+    {
+      "path": "/students-all-test-ppt",
+      "query": []
+    },
+    {
+      "path": "/students-calendar",
+      "query": []
+    },
+    {
+      "path": "/students-full-calendar",
+      "query": []
+    },
+    {
+      "path": "/students-walk-ins-list",
+      "query": []
+    },
+    {
+      "path": "/students-off-campus",
+      "query": []
+    },
+    {
+      "path": "/students-higher-education",
+      "query": []
+    },
+    {
+      "path": "/students-pi-space",
+      "query": []
+    },
+    {
+      "path": "/getprofileinfopopup/",
+      "query": [
+        "profileid"
+      ]
+    },
+    {
+      "path": "/getprofileinfopopup",
+      "query": [
+        "profileid"
+      ]
+    }
+  ],
+  "login_action_reviewed": true,
+  "note": "Login form verified at /students with action=https://placement.example.edu/studentlogin (POST), inputs: _token (hidden), rollNumber (text), studentPassword (password), rollNumberSignup (text).",
+  "reads_reviewed": "2026-11-05: GET-only list/schedule pages reached from the authenticated dashboard navigation. Excluded: resume, master-resume, add-preferences, academic, wellness, pi-space-post (personal data or forms, not needed). 2026-11-06: /getprofileinfopopup/?profileid=N (GET, JSON-wrapped HTML of the company/profile popup shown on All Companies: CTC, location, eligibility, JD) \u2014 read-only."
+}

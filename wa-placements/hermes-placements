@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+# Keep the model's tool surface limited to this MCP and omit inherited rules/memory.
+# Extra arguments are deliberately treated as a query, never as CLI flags.
+if [[ $# -eq 0 ]]; then
+  exec hermes chat --toolsets whatsapp_placements --ignore-rules
+else
+  exec hermes chat --toolsets whatsapp_placements --ignore-rules --query "$*"
+fi

@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Use this project's dependencies even when Hermes invokes a different Python."""
+import os
+from pathlib import Path
+import sys
+
+project = Path(__file__).resolve().parent
+project_python = project / ".venv" / "bin" / "python"
+if project_python.is_file() and Path(sys.prefix).resolve() != (project / ".venv").resolve():
+    os.execv(str(project_python), [str(project_python), str(project / "placement"), *sys.argv[1:]])
+
+from placement_reader.cli import main
+
+raise SystemExit(main())

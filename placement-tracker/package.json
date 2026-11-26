@@ -1,0 +1,1 @@
+{"name":"placement-tracker","version":"1.0.0","private":true,"type":"module","scripts":{"test":"/opt/node/bin/node --no-warnings --test --test-isolation=none test/*.test.mjs"},"engines":{"node":">=24"}}

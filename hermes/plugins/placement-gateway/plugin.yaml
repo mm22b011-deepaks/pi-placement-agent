@@ -1,0 +1,9 @@
+name: placement-gateway
+version: 1.0.0
+description: "WhatsApp: ignore '-' messages; answer E7 acks and common placement questions from the tracker without an LLM turn."
+author: local
+provides_hooks:
+  - pre_gateway_dispatch
+  - post_gateway_admission
+  - pre_llm_call
+  - transform_llm_output

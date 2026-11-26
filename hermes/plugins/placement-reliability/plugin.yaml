@@ -1,0 +1,9 @@
+name: placement-reliability
+version: 0.1.0
+description: Read memory safely and verify placement setup from evidence.
+author: local
+provides_tools:
+  - memory_read
+  - setup_verify
+provides_hooks:
+  - pre_tool_call
